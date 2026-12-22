@@ -1,0 +1,905 @@
+<!DOCTYPE html>
+<html lang="hy">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>ԿարդաLove 2027 × Կոկա-Կոլա</title>
+<meta name="claude:search" content="Armenian-language sponsorship landing page for the KardaLove 2027 book festival, with Coca-Cola as proposed title sponsor. Animated counters, growth charts, a budget donut, progress bars and an interactive visibility matrix. Dark teal and yellow, editorial look. Also known as a sponsorship proposal microsite or one-page pitch.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Sans+Armenian:wght@400;500;600;700;800;900&family=Noto+Serif+Armenian:wght@600;800&display=swap">
+<style>
+:root{
+  --ink:#04252e; --teal:#0a4a5a; --teal2:#0d6176; --deep:#06333f;
+  --sun:#ffd23f; --sun2:#ffb703; --cream:#f6f3ea; --white:#fff;
+  --mute:#4b6a73; --line:rgba(10,74,90,.14);
+  --r:22px;
+}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth}
+body{font-family:'Noto Sans Armenian','Inter',system-ui,sans-serif;color:var(--ink);background:var(--cream);line-height:1.55;overflow-x:hidden}
+img{display:block;max-width:100%}
+a{color:inherit;text-decoration:none}
+.wrap{width:min(1180px,92vw);margin:0 auto}
+section{padding:110px 0;position:relative}
+.eyebrow{display:inline-flex;align-items:center;gap:10px;font-size:13px;font-weight:700;letter-spacing:.14em;text-transform:uppercase;color:var(--teal2)}
+.eyebrow::before{content:"";width:34px;height:3px;background:var(--sun2);border-radius:3px}
+.dark .eyebrow{color:var(--sun)}
+h2{font-family:'Noto Serif Armenian',serif;font-weight:800;font-size:clamp(30px,4.2vw,52px);line-height:1.15;margin:16px 0 18px;letter-spacing:-.01em}
+.lead{font-size:18px;color:var(--mute);max-width:680px}
+.dark{background:var(--deep);color:#fff}
+.dark .lead{color:#b9d3da}
+.btn{display:inline-flex;align-items:center;gap:10px;padding:16px 28px;border-radius:999px;font-weight:700;font-size:16px;transition:.25s;border:2px solid transparent;cursor:pointer;font-family:inherit}
+.btn.sun{background:var(--sun);color:var(--ink)}
+.btn.sun:hover{transform:translateY(-3px);box-shadow:0 12px 30px -8px rgba(255,210,63,.7)}
+.btn.ghost{border-color:rgba(255,255,255,.35);color:#fff}
+.btn.ghost:hover{background:rgba(255,255,255,.1)}
+.btn:focus-visible,a:focus-visible,button:focus-visible{outline:3px solid var(--sun2);outline-offset:3px}
+
+/* reveal */
+.rv{opacity:0;transform:translateY(34px);transition:opacity .8s cubic-bezier(.2,.7,.2,1),transform .8s cubic-bezier(.2,.7,.2,1);transition-delay:var(--d,0s)}
+.rv.in{opacity:1;transform:none}
+.no-js .rv{opacity:1;transform:none}
+
+/* progress bar top */
+#scroll{position:fixed;top:0;left:0;height:4px;width:0;background:linear-gradient(90deg,var(--sun),var(--sun2));z-index:100}
+
+/* nav */
+nav{position:fixed;top:0;left:0;right:0;z-index:90;transition:.3s;padding:18px 0}
+nav.stuck{background:rgba(6,51,63,.9);backdrop-filter:blur(14px);padding:12px 0;box-shadow:0 8px 30px -12px rgba(0,0,0,.5)}
+nav .wrap{display:flex;align-items:center;justify-content:space-between;gap:20px}
+.logo{display:flex;align-items:center;gap:10px;color:#fff;font-weight:800;font-size:19px}
+.logo b{color:var(--sun)}
+.logo i{font-style:normal;font-weight:500;font-size:13px;opacity:.7;padding-left:10px;border-left:1px solid rgba(255,255,255,.3)}
+.links{display:flex;gap:26px;color:#d6e8ec;font-size:14px;font-weight:600}
+.links a{position:relative;padding:4px 0}
+.links a::after{content:"";position:absolute;left:0;bottom:-2px;height:2px;width:0;background:var(--sun);transition:.3s}
+.links a:hover::after{width:100%}
+nav .btn{padding:10px 20px;font-size:14px}
+@media(max-width:920px){.links{display:none}.logo i{display:none}}
+
+/* hero */
+.hero{min-height:100vh;background:radial-gradient(1000px 600px at 85% 10%,#0e6a80 0,transparent 60%),var(--deep);color:#fff;padding:140px 0 0;overflow:hidden}
+.hero .grid{display:grid;grid-template-columns:1.15fr .85fr;gap:50px;align-items:center}
+.badge{display:inline-block;background:rgba(255,210,63,.14);color:var(--sun);border:1px solid rgba(255,210,63,.4);padding:8px 16px;border-radius:99px;font-size:13px;font-weight:700;letter-spacing:.06em}
+.hero h1{font-family:'Noto Serif Armenian',serif;font-weight:800;font-size:clamp(42px,6.6vw,86px);line-height:1.05;margin:22px 0 22px;letter-spacing:-.02em}
+.hero h1 em{font-style:normal;color:var(--sun);position:relative;white-space:nowrap}
+.hero h1 em svg{position:absolute;left:0;bottom:-10px;width:100%;height:14px}
+.hero h1 em path{stroke-dasharray:400;stroke-dashoffset:400;animation:draw 1.4s .9s forwards ease-out}
+@keyframes draw{to{stroke-dashoffset:0}}
+.hero p.sub{font-size:19px;color:#b9d3da;max-width:540px}
+.cta{display:flex;flex-wrap:wrap;gap:14px;margin:34px 0}
+.meta{display:flex;flex-wrap:wrap;gap:12px}
+.meta span{background:rgba(255,255,255,.08);border:1px solid rgba(255,255,255,.14);padding:10px 16px;border-radius:14px;font-size:14px;font-weight:600}
+.meta b{color:var(--sun)}
+.visual{position:relative;height:620px}
+.ph{position:absolute;border-radius:28px;overflow:hidden;box-shadow:0 30px 60px -20px rgba(0,0,0,.6);border:4px solid rgba(255,255,255,.1)}
+.ph img{width:100%;height:100%;object-fit:cover}
+.ph.a{inset:0 70px 90px 0;animation:float 8s ease-in-out infinite}
+.ph.b{width:230px;height:290px;right:0;bottom:0;animation:float 9s -3s ease-in-out infinite}
+.float-card{position:absolute;left:-30px;bottom:40px;background:#fff;color:var(--ink);padding:16px 20px;border-radius:18px;box-shadow:0 20px 40px -12px rgba(0,0,0,.5);z-index:3;animation:float 7s -1s ease-in-out infinite}
+.float-card strong{display:block;font-size:30px;font-weight:900;color:var(--teal);line-height:1}
+.float-card small{font-size:13px;color:var(--mute);font-weight:600}
+.spin{position:absolute;top:-20px;right:20px;width:110px;height:110px;z-index:3}
+.spin svg{width:100%;height:100%;animation:rot 18s linear infinite}
+.spin .c{position:absolute;inset:0;display:grid;place-items:center;font-weight:900;font-size:26px;color:var(--ink)}
+@keyframes rot{to{transform:rotate(360deg)}}
+@keyframes float{50%{transform:translateY(-14px)}}
+.count{display:flex;gap:12px;margin-top:30px}
+.count div{background:#fff;color:var(--ink);border-radius:16px;padding:12px 6px;min-width:76px;text-align:center}
+.count b{display:block;font-size:30px;font-weight:900;color:var(--teal);font-variant-numeric:tabular-nums;line-height:1.1}
+.count small{font-size:12px;font-weight:700;color:var(--mute);letter-spacing:.08em}
+.marquee{margin-top:70px;background:var(--sun);color:var(--ink);overflow:hidden;white-space:nowrap;padding:16px 0;transform:rotate(-1.2deg) scale(1.03)}
+.marquee div{display:inline-block;animation:mq 35s linear infinite;font-weight:800;font-size:20px}
+.marquee span{margin:0 26px}
+.marquee span::after{content:"✦";margin-left:52px;opacity:.6}
+@keyframes mq{to{transform:translateX(-50%)}}
+@media(max-width:920px){.hero .grid{grid-template-columns:1fr}.visual{height:480px}.float-card{left:0}}
+
+/* stats strip */
+.stats{padding:0;margin-top:-1px}
+.stats .wrap{display:grid;grid-template-columns:repeat(4,1fr);gap:0;background:#fff;border-radius:var(--r);box-shadow:0 30px 60px -30px rgba(4,37,46,.35);margin-top:50px;margin-bottom:-40px;overflow:hidden;position:relative;z-index:2}
+.stat{padding:34px 28px;border-right:1px solid var(--line)}
+.stat:last-child{border:0}
+.stat b{font-family:'Noto Serif Armenian',serif;font-size:50px;font-weight:800;color:var(--teal);line-height:1;display:block}
+.stat b sup{font-size:26px;color:var(--sun2);vertical-align:top}
+.stat>span{font-size:14px;color:var(--mute);font-weight:600}
+@media(max-width:820px){.stats .wrap{grid-template-columns:1fr 1fr}.stat{border-bottom:1px solid var(--line)}}
+
+/* growth */
+.growth .cols{display:grid;grid-template-columns:1.25fr 1fr;gap:34px;margin-top:50px}
+.card{background:#fff;border-radius:var(--r);padding:32px;box-shadow:0 20px 50px -30px rgba(4,37,46,.35);border:1px solid var(--line)}
+.card h3{font-size:19px;margin-bottom:4px}
+.card .cap{font-size:14px;color:var(--mute);margin-bottom:18px}
+.tabs{display:flex;gap:8px;margin-bottom:18px;flex-wrap:wrap}
+.tabs button{border:1.5px solid var(--line);background:transparent;padding:8px 16px;border-radius:99px;font-family:inherit;font-weight:700;font-size:13px;color:var(--mute);cursor:pointer;transition:.2s}
+.tabs button[aria-pressed=true]{background:var(--teal);color:#fff;border-color:var(--teal)}
+.dark .tabs button{color:#b9d3da;border-color:rgba(255,255,255,.2)}
+.dark .tabs button[aria-pressed=true]{background:var(--sun);color:var(--ink);border-color:var(--sun)}
+svg text{font-family:inherit}
+.bar{transform-origin:bottom;transform:scaleY(0);transition:transform 1s cubic-bezier(.2,.8,.2,1)}
+.chart.in .bar{transform:scaleY(1)}
+.bar:hover{filter:brightness(1.15)}
+.lineP{stroke-dasharray:1200;stroke-dashoffset:1200;transition:stroke-dashoffset 2s .6s ease}
+.chart.in .lineP{stroke-dashoffset:0}
+.dot{opacity:0;transition:opacity .4s 1.6s}
+.chart.in .dot{opacity:1}
+.tip{min-height:24px;font-size:14px;font-weight:700;color:var(--teal);margin-top:6px}
+.pb{margin:20px 0}
+.pb .row{display:flex;justify-content:space-between;font-weight:700;font-size:15px;margin-bottom:8px}
+.pb .row em{font-style:normal;color:var(--teal2)}
+.track{height:12px;border-radius:99px;background:#e4edf0;overflow:hidden}
+.fill{height:100%;width:0;border-radius:99px;background:linear-gradient(90deg,var(--teal),var(--teal2));transition:width 1.6s cubic-bezier(.2,.8,.2,1);position:relative}
+.fill.s{background:linear-gradient(90deg,var(--sun2),var(--sun))}
+.fill::after{content:"";position:absolute;inset:0;background:linear-gradient(90deg,transparent,rgba(255,255,255,.45),transparent);transform:translateX(-100%);animation:shine 2.6s 1.8s infinite}
+@keyframes shine{to{transform:translateX(100%)}}
+@media(max-width:900px){.growth .cols{grid-template-columns:1fr}}
+
+/* why */
+.why .grid4{display:grid;grid-template-columns:repeat(4,1fr);gap:20px;margin-top:50px}
+.tile{background:rgba(255,255,255,.06);border:1px solid rgba(255,255,255,.12);border-radius:var(--r);padding:30px 26px;transition:.35s;position:relative;overflow:hidden}
+.tile:hover{transform:translateY(-8px);background:rgba(255,255,255,.1);border-color:var(--sun)}
+.tile .ic{width:54px;height:54px;border-radius:16px;background:var(--sun);display:grid;place-items:center;margin-bottom:20px}
+.tile .ic svg{width:28px;height:28px;stroke:var(--ink);fill:none;stroke-width:2;stroke-linecap:round;stroke-linejoin:round}
+.tile h3{font-size:18px;margin-bottom:10px}
+.tile p{font-size:14.5px;color:#b9d3da}
+@media(max-width:1000px){.why .grid4{grid-template-columns:1fr 1fr}}
+@media(max-width:560px){.why .grid4{grid-template-columns:1fr}}
+
+/* format */
+.format .split{display:grid;grid-template-columns:1fr 1fr;gap:60px;align-items:center}
+.steps{counter-reset:s;display:grid;gap:14px;margin-top:30px}
+.step{display:grid;grid-template-columns:56px 1fr;gap:18px;align-items:start;background:#fff;border-radius:18px;padding:18px 20px;border:1px solid var(--line);transition:.3s;cursor:default}
+.step:hover{transform:translateX(10px);border-color:var(--sun2);box-shadow:0 16px 30px -18px rgba(4,37,46,.4)}
+.step i{font-style:normal;font-weight:900;font-size:22px;width:56px;height:56px;border-radius:16px;background:var(--teal);color:var(--sun);display:grid;place-items:center}
+.step h3{font-size:17px}
+.step p{font-size:14px;color:var(--mute)}
+.mosaic{display:grid;grid-template-columns:1fr 1fr;gap:16px}
+.mosaic img{border-radius:24px;width:100%;height:100%;object-fit:cover;box-shadow:0 24px 50px -24px rgba(4,37,46,.5)}
+.mosaic div:nth-child(2){margin-top:50px}
+.mosaic div{aspect-ratio:3/4}
+@media(max-width:900px){.format .split{grid-template-columns:1fr}}
+
+/* kpi */
+.kpi{background:linear-gradient(180deg,#fff,#eef4f5)}
+.kgrid{display:grid;grid-template-columns:repeat(3,1fr);gap:20px;margin-top:50px}
+.k{background:#fff;border:1px solid var(--line);border-radius:var(--r);padding:30px;position:relative;overflow:hidden;transition:.3s}
+.k:hover{box-shadow:0 26px 50px -26px rgba(4,37,46,.45);transform:translateY(-6px)}
+.k .n{position:absolute;right:18px;top:6px;font-size:90px;font-weight:900;color:var(--teal);opacity:.07;line-height:1}
+.k h3{font-size:20px;color:var(--teal);margin-bottom:8px}
+.k p{font-size:15px;color:var(--mute)}
+.k::before{content:"";position:absolute;left:0;top:0;height:4px;width:0;background:var(--sun2);transition:width .5s}
+.k:hover::before{width:100%}
+@media(max-width:900px){.kgrid{grid-template-columns:1fr}}
+
+/* floors */
+.floors .stack{display:grid;grid-template-columns:1fr 1fr;gap:30px;margin-top:50px}
+.floor{border-radius:28px;padding:36px;position:relative;overflow:hidden;min-height:340px}
+.floor.f1{background:var(--sun);color:var(--ink)}
+.floor.f2{background:var(--teal);color:#fff}
+.floor .no{font-family:'Noto Serif Armenian',serif;font-size:120px;font-weight:800;line-height:.8;opacity:.18;position:absolute;right:24px;top:24px}
+.floor h3{font-size:26px;margin-bottom:16px}
+.floor ul{list-style:none;display:grid;gap:10px;margin-bottom:20px}
+.floor li{display:flex;gap:10px;font-weight:600;font-size:15.5px}
+.floor li::before{content:"";flex:none;width:8px;height:8px;border-radius:50%;background:currentColor;margin-top:9px;opacity:.7}
+.chips{display:flex;flex-wrap:wrap;gap:8px}
+.chips span{padding:7px 14px;border-radius:99px;font-size:13px;font-weight:700;background:rgba(255,255,255,.14);border:1px solid rgba(255,255,255,.3);transition:.25s}
+.chips span:hover{background:var(--sun);color:var(--ink);transform:translateY(-3px)}
+.result{margin-top:26px;background:var(--deep);color:#fff;border-radius:22px;padding:26px 32px;font-size:18px;font-weight:600;display:flex;gap:18px;align-items:center}
+.result b{color:var(--sun)}
+@media(max-width:800px){.floors .stack{grid-template-columns:1fr}}
+
+/* tech */
+.tech .split{display:grid;grid-template-columns:1fr 1.1fr;gap:50px;align-items:center}
+.tgrid{display:grid;grid-template-columns:1fr 1fr;gap:16px}
+.tc{background:rgba(255,255,255,.07);border:1px solid rgba(255,255,255,.14);border-radius:20px;padding:24px;transition:.3s}
+.tc:hover{background:var(--sun);color:var(--ink);transform:rotate(-1.5deg) translateY(-4px)}
+.tc:hover p,.tc:hover small{color:var(--ink)}
+.tc small{font-size:11.5px;font-weight:800;letter-spacing:.12em;color:var(--sun)}
+.tc h3{font-size:17px;margin:8px 0 6px}
+.tc p{font-size:14px;color:#b9d3da}
+.phone{width:260px;margin:0 auto 28px;background:#021a21;border-radius:36px;padding:14px;border:2px solid rgba(255,255,255,.2);box-shadow:0 30px 60px -20px #000;animation:float 7s ease-in-out infinite}
+.phone .scr{border-radius:24px;background:linear-gradient(160deg,var(--teal2),var(--deep));padding:22px 16px;min-height:300px}
+.bub{max-width:88%;padding:10px 14px;border-radius:16px;font-size:13.5px;margin-bottom:12px;opacity:0;transform:translateY(10px);animation:pop .5s forwards}
+.bub.l{background:#fff;color:var(--ink);border-bottom-left-radius:4px}
+.bub.r{background:var(--sun);color:var(--ink);margin-left:auto;border-bottom-right-radius:4px}
+.bub:nth-child(2){animation-delay:.8s}.bub:nth-child(3){animation-delay:1.8s}.bub:nth-child(4){animation-delay:2.8s}.bub:nth-child(5){animation-delay:3.8s}
+.phone .call{display:flex;align-items:center;gap:10px;font-size:13px;margin-bottom:16px;color:#fff;font-weight:700}
+.phone .call::before{content:"";width:10px;height:10px;border-radius:50%;background:#4cd964;animation:pulse 1.4s infinite}
+@keyframes pop{to{opacity:1;transform:none}}
+@keyframes pulse{0%{box-shadow:0 0 0 0 rgba(76,217,100,.7)}100%{box-shadow:0 0 0 12px transparent}}
+@media(max-width:900px){.tech .split{grid-template-columns:1fr}}
+
+/* game */
+.game .gg{display:grid;grid-template-columns:repeat(3,1fr);gap:18px;margin-top:50px}
+.g{background:#fff;border-radius:22px;padding:28px;border:1px solid var(--line);position:relative;transition:.35s}
+.g:hover{transform:translateY(-8px) rotate(.6deg);box-shadow:0 30px 50px -28px rgba(4,37,46,.5)}
+.g .q{font-family:'Noto Serif Armenian',serif;font-size:56px;font-weight:800;color:var(--sun2);line-height:1}
+.g h3{font-size:19px;margin:8px 0}
+.g p{font-size:14.5px;color:var(--mute)}
+.g.hl{background:var(--teal);color:#fff}
+.g.hl p{color:#cfe3e8}.g.hl .q{color:var(--sun)}
+@media(max-width:900px){.game .gg{grid-template-columns:1fr}}
+
+/* content numbers */
+.nums{display:grid;grid-template-columns:repeat(4,1fr);gap:20px;margin-top:50px}
+.nm{border-top:4px solid var(--sun);padding-top:20px}
+.nm b{font-family:'Noto Serif Armenian',serif;font-size:76px;font-weight:800;line-height:1;color:var(--sun);display:block}
+.nm h3{font-size:17px;margin:10px 0 6px}
+.nm p{font-size:14px;color:#b9d3da}
+@media(max-width:900px){.nums{grid-template-columns:1fr 1fr}}
+
+/* marketing */
+.mk{display:grid;grid-template-columns:repeat(5,1fr);gap:14px;margin-top:50px}
+.m{background:#fff;border:1px solid var(--line);border-radius:20px;padding:24px 20px;transition:.3s}
+.m:hover{background:var(--teal);color:#fff;transform:translateY(-8px)}
+.m:hover p{color:#cfe3e8}
+.m .ic{width:46px;height:46px;border-radius:14px;background:var(--cream);display:grid;place-items:center;margin-bottom:16px}
+.m:hover .ic{background:var(--sun)}
+.m .ic svg{width:24px;height:24px;stroke:var(--teal);fill:none;stroke-width:2;stroke-linecap:round;stroke-linejoin:round}
+.m:hover .ic svg{stroke:var(--ink)}
+.m h3{font-size:16px;margin-bottom:8px}
+.m p{font-size:13.5px;color:var(--mute)}
+.quote{margin-top:30px;padding:26px 32px;border-radius:22px;background:var(--sun);font-weight:700;font-size:19px}
+@media(max-width:1000px){.mk{grid-template-columns:1fr 1fr}}
+
+/* budget */
+.budget .split{display:grid;grid-template-columns:.9fr 1.1fr;gap:60px;align-items:center;margin-top:40px}
+.donut{position:relative;width:min(380px,80vw);margin:0 auto}
+.donut svg{transform:rotate(-90deg);width:100%}
+.donut circle{fill:none;stroke-width:34;transition:stroke-dashoffset 1.6s cubic-bezier(.2,.8,.2,1),opacity .3s,stroke-width .3s;cursor:pointer}
+.donut .ctr{position:absolute;inset:0;display:grid;place-content:center;text-align:center;pointer-events:none}
+.donut .ctr b{font-family:'Noto Serif Armenian',serif;font-size:62px;color:var(--sun);line-height:1}
+.donut .ctr small{font-size:14px;color:#b9d3da;font-weight:600}
+.tier{display:block;width:100%;text-align:left;font-family:inherit;color:inherit;background:rgba(255,255,255,.06);border:1.5px solid rgba(255,255,255,.14);border-radius:20px;padding:22px 24px;margin-bottom:14px;cursor:pointer;transition:.3s}
+.tier:hover,.tier[aria-pressed=true]{background:rgba(255,210,63,.12);border-color:var(--sun);transform:translateX(8px)}
+.tier .top{display:flex;justify-content:space-between;align-items:center;gap:10px}
+.tier .top span{font-weight:800;font-size:13px;letter-spacing:.1em;color:var(--sun)}
+.tier .top b{font-family:'Noto Serif Armenian',serif;font-size:36px}
+.tier p{font-size:14px;color:#b9d3da;margin:6px 0 12px}
+.tier .track{background:rgba(255,255,255,.12);height:8px}
+.tier .fill{background:var(--sun)}
+.sw{display:inline-block;width:10px;height:10px;border-radius:50%;margin-right:8px}
+@media(max-width:900px){.budget .split{grid-template-columns:1fr}}
+
+/* package */
+.pk{display:grid;grid-template-columns:repeat(3,1fr);gap:20px;margin-top:50px}
+.p{background:#fff;border-radius:var(--r);padding:30px;border:1px solid var(--line);position:relative;overflow:hidden;transition:.35s}
+.p::after{content:"";position:absolute;right:-40px;bottom:-40px;width:120px;height:120px;border-radius:50%;background:var(--sun);opacity:.0;transition:.4s}
+.p:hover::after{opacity:.35;transform:scale(1.6)}
+.p:hover{transform:translateY(-6px)}
+.p .n{display:inline-grid;place-items:center;width:42px;height:42px;border-radius:12px;background:var(--teal);color:var(--sun);font-weight:800;margin-bottom:14px}
+.p h3{font-size:18px;margin-bottom:8px}
+.p p{font-size:14.5px;color:var(--mute)}
+.note{margin-top:22px;font-weight:600;color:var(--teal)}
+@media(max-width:900px){.pk{grid-template-columns:1fr}}
+
+/* activations */
+.act .ag{display:grid;grid-template-columns:repeat(2,1fr);gap:20px;margin-top:50px}
+.a{display:flex;gap:20px;background:rgba(255,255,255,.06);border:1px solid rgba(255,255,255,.14);border-radius:24px;padding:28px;transition:.3s}
+.a:hover{background:rgba(255,255,255,.12);transform:scale(1.02)}
+.a .ring{flex:none;width:64px;height:64px;border-radius:50%;border:3px dashed var(--sun);display:grid;place-items:center;color:var(--sun);font-weight:900;font-size:20px;animation:rot 20s linear infinite}
+.a .ring span{animation:rot 20s linear infinite reverse}
+.a h3{font-size:19px;margin-bottom:6px}
+.a p{font-size:14.5px;color:#b9d3da}
+@media(max-width:800px){.act .ag{grid-template-columns:1fr}}
+
+/* matrix */
+.mx{background:#fff;border-radius:var(--r);border:1px solid var(--line);overflow:hidden;margin-top:30px}
+.mxh{display:grid;grid-template-columns:150px repeat(3,1fr);background:var(--teal);color:#fff;font-weight:700;font-size:14px}
+.mxh div{padding:16px 20px;transition:.2s}
+.mxr{display:grid;grid-template-columns:150px repeat(3,1fr);border-top:1px solid var(--line);font-size:14px}
+.mxr>div{padding:18px 20px;color:var(--mute)}
+.mxr>div:first-child{font-weight:800;color:var(--teal);background:var(--cream)}
+.mxr>div.hot,.mxh div.hot{background:rgba(255,210,63,.35);color:var(--ink)}
+.mxh div.hot{background:var(--sun);color:var(--ink)}
+.mxr>div.hot{font-weight:600}
+.mxs{overflow-x:auto}
+.mxs .in{min-width:760px}
+
+/* results */
+.res .rg{display:grid;grid-template-columns:repeat(3,1fr);gap:20px;margin-top:50px}
+.r{border-radius:var(--r);padding:30px;background:rgba(255,255,255,.07);border:1px solid rgba(255,255,255,.14);transition:.3s}
+.r:hover{border-color:var(--sun);transform:translateY(-6px)}
+.r .meter{width:64px;height:64px;margin-bottom:18px}
+.r .meter circle{fill:none;stroke-width:6}
+.r .meter .bg{stroke:rgba(255,255,255,.14)}
+.r .meter .fg{stroke:var(--sun);stroke-linecap:round;stroke-dasharray:176;stroke-dashoffset:176;transition:stroke-dashoffset 1.6s cubic-bezier(.2,.8,.2,1);transform:rotate(-90deg);transform-origin:center}
+.r.in .meter .fg{stroke-dashoffset:var(--o)}
+.r h3{font-size:19px;margin-bottom:6px;color:var(--sun)}
+.r p{font-size:14.5px;color:#b9d3da}
+.after{margin-top:34px;font-size:18px;color:#d6e8ec;max-width:760px}
+@media(max-width:900px){.res .rg{grid-template-columns:1fr}}
+
+/* cta */
+.final{background:linear-gradient(135deg,var(--sun) 0,#ffe27a 100%);text-align:center;overflow:hidden}
+.final h2{font-size:clamp(34px,5.4vw,70px);max-width:900px;margin:18px auto}
+.final p{max-width:680px;margin:0 auto 34px;font-size:18px;font-weight:500}
+.final .btn.dk{background:var(--deep);color:#fff}
+.final .btn.dk:hover{transform:translateY(-3px);box-shadow:0 14px 30px -10px rgba(0,0,0,.5)}
+.final .btn.out{border-color:var(--deep);color:var(--deep)}
+.final .btn.out:hover{background:rgba(6,51,63,.1)}
+.blob{position:absolute;border-radius:50%;background:rgba(10,74,90,.08);animation:float 10s ease-in-out infinite}
+footer{background:var(--ink);color:#8fb0b8;padding:34px 0;font-size:14px}
+footer .wrap{display:flex;justify-content:space-between;flex-wrap:wrap;gap:12px}
+
+/* ---------- ROBOT SECTION ---------- */
+#robot{position:relative;padding:120px 0 130px;overflow:hidden;background:
+  radial-gradient(900px 560px at 50% 62%,rgba(63,224,255,.16),transparent 65%),
+  radial-gradient(700px 400px at 90% 0,#0e6a80 0,transparent 60%),var(--deep)}
+#robot::before{content:"";position:absolute;inset:0;background-image:radial-gradient(rgba(255,255,255,.09) 1.2px,transparent 1.2px);background-size:34px 34px;mask-image:radial-gradient(ellipse at 50% 55%,#000 20%,transparent 75%);-webkit-mask-image:radial-gradient(ellipse at 50% 55%,#000 20%,transparent 75%)}
+#robot .eyebrow{display:inline-flex;align-items:center;gap:10px;font-size:13px;font-weight:700;letter-spacing:.14em;color:var(--sun)}
+#robot .eyebrow::before{content:"";width:34px;height:3px;background:var(--sun2);border-radius:3px}
+#robot .head{text-align:center;position:relative;z-index:3;margin-bottom:30px}
+#robot .head .eyebrow{justify-content:center}
+#robot .head h2{font-family:'Noto Serif Armenian',serif;font-weight:800;font-size:clamp(34px,5.4vw,70px);line-height:1.1;margin:16px auto 0;max-width:900px;letter-spacing:-.01em}
+#robot .head h2 em{font-style:normal;color:var(--sun);position:relative;white-space:nowrap}
+#robot .head h2 em svg{position:absolute;left:0;bottom:-10px;width:100%;height:14px}
+#robot .head h2 em path{stroke-dasharray:400;stroke-dashoffset:400}
+#robot .head.in h2 em path{animation:draw 1.4s .5s forwards ease-out}
+@keyframes draw{to{stroke-dashoffset:0}}
+#robot .stage{position:relative;display:grid;grid-template-columns:1fr minmax(300px,380px) 1fr;gap:0 70px;align-items:center;min-height:720px;z-index:2}
+#robot .col{display:grid;gap:46px}
+#robot .col.l{justify-items:end}
+/* floating books */
+#robot .fl{position:absolute;z-index:1;opacity:0;pointer-events:none;animation:rise 14s linear infinite}
+#robot .fl svg{width:100%;height:100%;fill:none;stroke:var(--sun);stroke-width:1.8;stroke-linecap:round;stroke-linejoin:round}
+@keyframes rise{0%{transform:translateY(40px) rotate(-8deg);opacity:0}15%{opacity:.5}85%{opacity:.5}100%{transform:translateY(-420px) rotate(14deg);opacity:0}}
+/* robot centre */
+#robot .rhero{position:relative;height:700px;display:grid;place-items:end center}
+#robot .ring{position:absolute;left:50%;top:48%;width:560px;height:560px;margin:-280px 0 0 -280px;border-radius:50%;
+  background:conic-gradient(from 0deg,transparent 0 55%,rgba(63,224,255,.55) 78%,transparent 100%);
+  -webkit-mask:radial-gradient(circle,transparent 62%,#000 63%,#000 64.5%,transparent 65.5%);mask:radial-gradient(circle,transparent 62%,#000 63%,#000 64.5%,transparent 65.5%);animation:spin 9s linear infinite}
+#robot .ring.r2{width:660px;height:660px;margin:-330px 0 0 -330px;animation-duration:16s;animation-direction:reverse;opacity:.55;
+  background:conic-gradient(from 0deg,transparent 0 60%,rgba(255,210,63,.7) 85%,transparent 100%)}
+@keyframes spin{to{transform:rotate(360deg)}}
+#robot .halo{position:absolute;left:50%;top:46%;width:380px;height:380px;margin:-190px 0 0 -190px;border-radius:50%;background:radial-gradient(circle,rgba(63,224,255,.32),transparent 68%);animation:breathe 4s ease-in-out infinite}
+@keyframes breathe{50%{transform:scale(1.18);opacity:.7}}
+#robot .plat{position:absolute;bottom:-14px;left:50%;width:360px;height:70px;margin-left:-180px;border-radius:50%;
+  background:radial-gradient(ellipse,rgba(63,224,255,.55),rgba(63,224,255,.05) 62%,transparent 70%);border:1.5px solid rgba(63,224,255,.5);animation:pl 3.2s ease-in-out infinite}
+#robot .plat.p2{width:250px;height:46px;margin-left:-125px;bottom:-2px;border-color:rgba(255,210,63,.7);background:none;animation-delay:-1.6s}
+@keyframes pl{50%{transform:scale(1.08);opacity:.65}}
+#robot .bot{position:relative;z-index:2;height:640px;width:auto;filter:drop-shadow(0 30px 40px rgba(0,0,0,.55));animation:bob 5s ease-in-out infinite}
+@keyframes bob{50%{transform:translateY(-14px)}}
+#robot .scan{position:absolute;z-index:3;left:50%;width:300px;margin-left:-150px;height:3px;top:8%;background:linear-gradient(90deg,transparent,var(--cyan),transparent);box-shadow:0 0 18px 4px rgba(63,224,255,.7);animation:scan 4.5s ease-in-out infinite;mix-blend-mode:screen}
+@keyframes scan{0%,100%{top:8%;opacity:0}10%,90%{opacity:1}50%{top:88%}}
+#robot .eye{position:absolute;z-index:3;left:50%;top:12%;width:70px;height:70px;margin-left:-35px;border-radius:50%;border:2px solid var(--cyan);animation:ping 2.8s ease-out infinite;opacity:0}
+#robot .eye.e2{animation-delay:1.4s}
+@keyframes ping{0%{transform:scale(.5);opacity:.9}100%{transform:scale(3.6);opacity:0}}
+#robot .tag{position:absolute;z-index:4;left:50%;bottom:-62px;transform:translateX(-50%);background:var(--sun);color:var(--ink);font-weight:800;font-size:15px;padding:10px 22px;border-radius:99px;white-space:nowrap;box-shadow:0 14px 30px -10px rgba(255,210,63,.6)}
+/* cards */
+#robot .rcard{position:relative;width:min(100%,360px);background:rgba(255,255,255,.07);border:1.5px solid rgba(255,255,255,.16);border-radius:24px;padding:26px 26px 26px 26px;backdrop-filter:blur(8px);cursor:default;transition:transform .4s,background .4s,border-color .4s,box-shadow .4s;
+  opacity:0;transform:translateX(var(--fx,-40px))}
+#robot .col.r .rcard{--fx:40px}
+#robot .in .rcard{opacity:1;transform:none;transition:opacity .8s var(--d,0s),transform .8s var(--d,0s) cubic-bezier(.2,.8,.2,1),background .4s,border-color .4s,box-shadow .4s}
+#robot .rcard.on,#robot .rcard:hover{background:rgba(255,210,63,.14);border-color:var(--sun);box-shadow:0 24px 50px -24px rgba(255,210,63,.55);transform:translateY(-6px) scale(1.03)}
+#robot .rcard .rn{position:absolute;top:14px;right:20px;font-family:'Noto Serif Armenian',serif;font-weight:800;font-size:46px;line-height:1;color:#fff;opacity:.09}
+#robot .ric{width:60px;height:60px;border-radius:18px;background:var(--sun);display:grid;place-items:center;margin-bottom:18px;transition:.4s}
+#robot .ric svg{width:32px;height:32px;fill:none;stroke:var(--ink);stroke-width:2;stroke-linecap:round;stroke-linejoin:round}
+#robot .rcard.on .ric,#robot .rcard:hover .ric{transform:rotate(-8deg) scale(1.1)}
+#robot .rcard p{font-size:19px;font-weight:700;line-height:1.35}
+/* connector */
+#robot .rcard::after{content:"";position:absolute;top:50%;width:70px;height:3px;margin-top:-1.5px;background:repeating-linear-gradient(90deg,var(--cyan) 0 8px,transparent 8px 16px);background-size:16px 3px;animation:flow 1s linear infinite;opacity:.45;transition:.4s}
+#robot .col.l .rcard::after{left:100%}
+#robot .col.r .rcard::after{right:100%;animation-direction:reverse}
+#robot .rcard.on::after,#robot .rcard:hover::after{opacity:1;background:repeating-linear-gradient(90deg,var(--sun) 0 8px,transparent 8px 16px)}
+@keyframes flow{to{background-position:16px 0}}
+#robot .rcard::before{content:"";position:absolute;top:50%;width:12px;height:12px;margin-top:-6px;border-radius:50%;background:var(--cyan);box-shadow:0 0 0 0 rgba(63,224,255,.7);animation:dotp 2s infinite}
+#robot .col.l .rcard::before{left:calc(100% + 70px)}
+#robot .col.r .rcard::before{right:calc(100% + 70px)}
+@keyframes dotp{70%{box-shadow:0 0 0 14px transparent}100%{box-shadow:0 0 0 0 transparent}}
+#robot .foot{position:relative;z-index:3;text-align:center;margin-top:96px;color:#b9d3da;font-size:15px}
+@media(max-width:1040px){#robot .stage{grid-template-columns:1fr;gap:30px;min-height:0}
+#robot .rhero{order:-1;height:560px;margin-bottom:56px}
+#robot .bot{height:500px}
+#robot .ring{width:440px;height:440px;margin:-220px 0 0 -220px}
+#robot .ring.r2{width:520px;height:520px;margin:-260px 0 0 -260px}
+#robot .col{gap:18px}
+#robot .col.l{justify-items:stretch}
+#robot .col .rcard{width:100%}
+#robot .rcard::after,#robot .rcard::before{display:none}
+#robot .foot{margin-top:70px}
+}
+@media(prefers-reduced-motion:reduce){#robot *,#robot *::before,#robot *::after{animation:none!important}
+#robot .rcard,#robot .in .rcard{opacity:1;transform:none}
+#robot .head h2 em path{stroke-dashoffset:0}
+}
+#robot,#robot h2{color:#fff}
+#tech{background:linear-gradient(165deg,#0a4a5a,#06333f 70%)}
+
+/* brand integration */
+.nlogo{height:38px;width:auto;filter:drop-shadow(0 4px 8px rgba(0,0,0,.35))}
+.logo i{display:inline-block}
+.goose{position:absolute;right:-26px;bottom:-34px;width:270px;z-index:4;transform-origin:50% 95%;filter:drop-shadow(0 22px 22px rgba(0,0,0,.4));animation:sway 5.5s ease-in-out infinite}
+@keyframes sway{0%,100%{transform:rotate(-2deg)}50%{transform:rotate(3deg) translateY(-10px)}}
+.whead{display:grid;grid-template-columns:1fr minmax(260px,460px);gap:40px;align-items:center}
+.whead .scene{width:100%;height:auto;filter:drop-shadow(0 26px 30px rgba(0,0,0,.35));animation:float 7s ease-in-out infinite}
+.whead .scene.lounge{border-radius:26px;box-shadow:0 26px 50px -22px rgba(0,0,0,.6)}
+@media(max-width:900px){.whead{grid-template-columns:1fr}.whead .scene{max-width:420px;margin:0 auto}.goose{width:200px;right:-6px}}
+.tile .shelf{width:100%;height:auto;margin-top:16px;border-radius:12px;transition:transform .5s}
+.tile:hover .shelf{transform:scale(1.06) rotate(-1.5deg)}
+.mkt .wm{position:absolute;right:6%;top:50px;width:190px;opacity:.22;filter:saturate(1.1);animation:float 9s ease-in-out infinite;pointer-events:none}
+@media(max-width:700px){.mkt .wm{width:110px;right:4%}}
+.lock{display:flex;width:max-content;max-width:100%;margin:0 auto 22px;align-items:center;gap:18px;background:#fff;padding:12px 24px;border-radius:99px;box-shadow:0 18px 40px -20px rgba(4,37,46,.5);font-weight:800;font-size:22px;color:var(--teal)}
+.lock b{color:var(--sun2)}.lock i{width:2px;height:34px;background:var(--line)}.lock img{height:46px;width:auto}
+.goose2{position:absolute;left:3%;bottom:-6px;width:250px;transform-origin:50% 95%;animation:sway 6s ease-in-out infinite;z-index:1}
+@media(max-width:1100px){.goose2{display:none}}
+.shelfrow{display:flex;justify-content:center;margin-top:56px}.shelf2{width:min(520px,86%);height:auto;filter:drop-shadow(0 24px 28px rgba(0,0,0,.45));animation:float 7s ease-in-out infinite}
+
+/* coca-cola theme */
+.ccname{display:inline-block;background:#e41e2b;color:#fff;font-weight:800;font-size:15px;line-height:1;padding:8px 14px;border-radius:99px;letter-spacing:.01em;box-shadow:0 6px 16px -6px rgba(228,30,43,.7);white-space:nowrap}
+.ccname.big{font-size:22px;padding:11px 20px}
+.goose{width:430px!important;right:-70px!important;bottom:-30px!important;animation:none!important;filter:none!important}
+.goose2{width:330px!important;animation:none!important}
+.whead .scene{filter:none!important}.shelf2{filter:none!important;width:min(560px,90%)!important}
+.mkt .wm{width:170px!important;opacity:.35!important}
+.lock{background:var(--deep)!important;color:#fff!important}.lock i{background:rgba(255,255,255,.25)!important}
+.fizz{position:absolute;inset:0;pointer-events:none;overflow:hidden;z-index:0}
+.fizz span{position:absolute;bottom:-30px;border-radius:50%;background:radial-gradient(circle at 30% 30%,rgba(255,255,255,.75),rgba(255,255,255,.08));animation:fz linear infinite}
+@keyframes fz{0%{transform:translate(0,0);opacity:0}10%{opacity:.8}100%{transform:translate(var(--dx),-110vh);opacity:0}}
+.hero .wrap{position:relative;z-index:1}
+@media(max-width:900px){.goose{width:300px!important;right:-20px!important}}
+
+/* supplied visuals */
+.mkt .shelf2{width:min(300px,70%)!important}
+.ccname{background:#fff!important;padding:5px 12px!important;box-shadow:0 6px 16px -8px rgba(0,0,0,.5)!important}
+.ccname img{display:block;height:20px;width:auto}
+.ccname.big{padding:9px 18px!important}.ccname.big img{height:30px}
+.goose{width:235px!important;right:-10px!important;bottom:-20px!important}
+.goose2{width:200px!important;left:4%!important;bottom:-10px!important}
+.mkt .wm{width:300px!important;opacity:.14!important;right:4%!important;top:60px!important}
+.whead .scene{max-height:420px;object-fit:contain}
+.shelf2{width:min(640px,92%)!important}
+@media(max-width:900px){.goose{width:170px!important;right:0!important;bottom:-10px!important}}
+@media(prefers-reduced-motion:reduce){
+  *,*::before,*::after{animation:none!important;transition-duration:.01ms!important}
+  .rv{opacity:1;transform:none}
+  html{scroll-behavior:auto}
+}
+</style>
+</head>
+<body class="no-js">
+<div id="scroll"></div>
+
+<nav id="nav">
+  <div class="wrap">
+    <a class="logo" href="#top"><span>Կարդա<b>Love</b></span><i>×</i><span class="ccname"><img src="img/logo.webp" alt="Coca-Cola"></span></a>
+    <div class="links">
+      <a href="#format">Ձևաչափ</a><a href="#robot">Ռոբոտ</a><a href="#growth">Աճ</a><a href="#why">Ինչու՞ Կոկա-Կոլա</a><a href="#tech">Տեխնոլոգիա</a><a href="#budget">Բյուջե</a><a href="#package">Փաթեթ</a><a href="#results">Արդյունքներ</a>
+    </div>
+    <a class="btn sun" href="#contact">Կապ</a>
+  </div>
+</nav>
+
+<!-- HERO -->
+<header class="hero" id="top">
+  <div class="fizz" id="fizz" aria-hidden="true"></div>
+  <div class="wrap grid">
+    <div>
+      <span class="badge rv">ՀԱՄԱԳՈՐԾԱԿՑՈՒԹՅԱՆ ԱՌԱՋԱՐԿ · 2027</span>
+      <h1 class="rv" style="--d:.1s">Գիրք կարդալը տոնից վերածել <em>կենսակերպի<svg viewBox="0 0 300 14" preserveAspectRatio="none" aria-hidden="true"><path d="M3 9 C60 2, 120 13, 180 6 S270 4, 297 8" stroke="#ffd23f" stroke-width="5" fill="none" stroke-linecap="round"/></svg></em></h1>
+      <p class="sub rv" style="--d:.2s">ԿարդաLove գրքի փառատոնը՝ 5-րդ տարին անընդմեջ, գիրք նվիրելու օրվա առթիվ ողջ ինտելեկտուալ համայնքին հավաքում է մեկ հարկի տակ։</p>
+      <div class="cta rv" style="--d:.3s">
+        <a class="btn sun" href="#package">Տեսնել փաթեթը →</a>
+        <a class="btn ghost" href="#growth">Փառատոնի աճը</a>
+      </div>
+      <div class="meta rv" style="--d:.4s">
+        <span><b>Փետրվարի 19, 20, 21</b></span>
+        <span>Խորենացի 15, Էլիտ Պլազա (1-ին և 2-րդ հարկեր)</span>
+      </div>
+      <div class="count rv" style="--d:.5s" aria-label="Հետհաշվարկ մինչև փառատոնը">
+        <div><b id="cd">0</b><small>ՕՐ</small></div><div><b id="ch">0</b><small>ԺԱՄ</small></div><div><b id="cm">0</b><small>ՐՈՊԵ</small></div><div><b id="cs">0</b><small>ՎՐԿ</small></div>
+      </div>
+    </div>
+    <div class="visual rv" style="--d:.2s">
+      <div class="spin">
+        <svg viewBox="0 0 120 120" aria-hidden="true"><defs><path id="cp" d="M60,60 m-46,0 a46,46 0 1,1 92,0 a46,46 0 1,1 -92,0"/></defs><circle cx="60" cy="60" r="58" fill="#ffd23f"/><text font-size="11.5" font-weight="800" fill="#04252e" letter-spacing="2"><textPath href="#cp">ԿԱՐԴԱLOVE · 5-ՐԴ ՏԱՐԻ · 2027 ·</textPath></text></svg>
+        <div class="c">5</div>
+      </div>
+      <div class="ph a"><img src="img/atrium.jpg" alt="Էլիտ Պլազայի ատրիումը ԿարդաLove փառատոնի ժամանակ"></div>
+      <img class="goose" src="img/bottle.webp" alt="Կոկա-Կոլայի շիշ և թռչող գրքեր">
+      <div class="float-card"><strong>15,000+</strong><small>այցելու 2027-ին</small></div>
+    </div>
+  </div>
+  <div class="marquee" aria-hidden="true"><div>
+    <span>Գրքի տոնավաճառ</span><span>Ինտելեկտուալ ժամանց</span><span>AI փորձառություններ</span><span>Թատերական ներկայացումներ</span><span>QR խաղեր և մրցաշարեր</span><span>Հեռախոսազանգ գրողների հետ</span>
+    <span>Գրքի տոնավաճառ</span><span>Ինտելեկտուալ ժամանց</span><span>AI փորձառություններ</span><span>Թատերական ներկայացումներ</span><span>QR խաղեր և մրցաշարեր</span><span>Հեռախոսազանգ գրողների հետ</span>
+  </div></div>
+</header>
+
+<!-- STATS -->
+<div class="stats"><div class="wrap rv">
+  <div class="stat"><b><span data-n="15000" data-f="1">0</span><sup>+</sup></b><span>Այցելու, տարեցտարի աճող թիրախային լսարան</span></div>
+  <div class="stat"><b><span data-n="5">0</span><sup>-րդ</sup></b><span>տարին անընդմեջ</span></div>
+  <div class="stat"><b><span data-n="3">0</span></b><span>օր՝ փետրվարի 19, 20, 21</span></div>
+  <div class="stat"><b><span data-n="2">0</span></b><span>հարկ՝ գրքեր և ակտիվություններ</span></div>
+</div></div>
+
+<!-- FORMAT -->
+<section class="format" id="format">
+  <div class="wrap split">
+    <div>
+      <span class="eyebrow rv">Փառատոնի ձևաչափը</span>
+      <h2 class="rv">Հինգ ուղղություն մեկ հարկի տակ</h2>
+      <div class="steps">
+        <div class="step rv"><i>01</i><div><h3>Գրքի տոնավաճառ՝ Գրքի քաղաք</h3><p>Ընդարձակ, լուսավոր և թեմատիկ տաղավարներով ներկայացված գրքեր։</p></div></div>
+        <div class="step rv" style="--d:.05s"><i>02</i><div><h3>Ինտելեկտուալ ժամանց</h3><p>Խաղեր, բաթլներ, մրցաշարեր և ինտերակտիվ ձևաչափեր։</p></div></div>
+        <div class="step rv" style="--d:.1s"><i>03</i><div><h3>Փորձառությունների միջանցք</h3><p>AI/ԱԲ փորձառություններ, գրքի տպագրություն տեղում, հեռախոսազանգեր գրողների հետ, կույր հանդիպումներ։</p></div></div>
+        <div class="step rv" style="--d:.15s"><i>04</i><div><h3>Մշակույթն ու արվեստը՝ գրքի կողքին</h3><p>Դերասաններ, արտիստներ, գրողներ և գրականագետներ՝ ելույթներ և շնորհանդեսներ։</p></div></div>
+        <div class="step rv" style="--d:.2s"><i>05</i><div><h3>Թատերական ներկայացումներ</h3><p>Թատերական ընթերցումներ, տիկնիկային ներկայացում։</p></div></div>
+      </div>
+    </div>
+    <div class="mosaic rv" style="--d:.2s">
+      <div><img src="img/tech1.jpg" alt="Գրքային անկյուն՝ բազկաթոռով" loading="lazy"></div>
+      <div><img src="img/tech2.jpg" alt="Հանգստի զոնա գրադարակի կողքին" loading="lazy"></div>
+    </div>
+  </div>
+</section>
+
+<!-- ROBOT -->
+<section class="robot" id="robot">
+  <!-- floating book glyphs -->
+  <span class="fl" style="left:6%;bottom:8%;width:46px;height:46px;animation-delay:0s"><svg viewBox="0 0 24 24"><path d="M4 5a2 2 0 0 1 2-2h13v16H6a2 2 0 0 0-2 2z"/><path d="M8 7h7"/></svg></span>
+  <span class="fl" style="left:18%;bottom:2%;width:30px;height:30px;animation-delay:-5s"><svg viewBox="0 0 24 24"><path d="M12 3l2.6 5.6 6 .7-4.5 4.1 1.3 6L12 16.400 6.600 19.400l1.300-6L3.400 9.300l6-.7z"/></svg></span>
+  <span class="fl" style="left:34%;bottom:0;width:38px;height:38px;animation-delay:-9s"><svg viewBox="0 0 24 24"><path d="M2 6c3-1.500 6-1.500 10 1 4-2.500 7-2.500 10-1v13c-3-1.500-6-1.500-10 1-4-2.500-7-2.500-10-1z"/><path d="M12 7v13"/></svg></span>
+  <span class="fl" style="left:62%;bottom:4%;width:34px;height:34px;animation-delay:-3s"><svg viewBox="0 0 24 24"><path d="M4 5a2 2 0 0 1 2-2h13v16H6a2 2 0 0 0-2 2z"/><path d="M8 7h7"/></svg></span>
+  <span class="fl" style="left:78%;bottom:0;width:44px;height:44px;animation-delay:-7s"><svg viewBox="0 0 24 24"><path d="M2 6c3-1.500 6-1.500 10 1 4-2.500 7-2.500 10-1v13c-3-1.500-6-1.500-10 1-4-2.500-7-2.500-10-1z"/><path d="M12 7v13"/></svg></span>
+  <span class="fl" style="left:92%;bottom:6%;width:28px;height:28px;animation-delay:-11s"><svg viewBox="0 0 24 24"><path d="M12 3l2.6 5.6 6 .7-4.5 4.1 1.3 6L12 16.400 6.600 19.400l1.300-6L3.400 9.300l6-.7z"/></svg></span>
+
+  <div class="wrap">
+    <div class="head" id="rbHead">
+      <span class="eyebrow">ԿԱՐԴԱLOVE 2027</span>
+      <h2>Անիմա Ռոբոտը ԿարդաLove <em>փառատոնին<svg viewBox="0 0 300 14" preserveAspectRatio="none" aria-hidden="true"><path d="M3 9 C60 2, 120 13, 180 6 S270 4, 297 8" stroke="#ffd23f" stroke-width="5" fill="none" stroke-linecap="round"/></svg></em></h2>
+    </div>
+
+    <div class="stage" id="rbStage">
+      <div class="col l">
+        <div class="rcard" style="--d:.2s"><span class="rn">01</span><div class="ric"><svg viewBox="0 0 24 24"><path d="M4 5a2 2 0 0 1 2-2h13v16H6a2 2 0 0 0-2 2z"/><path d="M8 7h7M8 11h5"/></svg></div><p>Այցելուներին գրքեր է խորհուրդ տալու</p></div>
+        <div class="rcard" style="--d:.4s"><span class="rn">02</span><div class="ric"><svg viewBox="0 0 24 24"><path d="M2 6c3-1.500 6-1.500 10 1 4-2.500 7-2.500 10-1v13c-3-1.500-6-1.500-10 1-4-2.500-7-2.500-10-1z"/><path d="M12 7v13"/></svg></div><p>Հեքիաթ է ընթերցելու երեխաների համար</p></div>
+      </div>
+
+      <div class="rhero">
+        <div class="halo"></div><div class="ring"></div><div class="ring r2"></div>
+        <div class="plat"></div><div class="plat p2"></div>
+        <span class="eye"></span><span class="eye e2"></span>
+        <img class="bot" src="img/robot.webp" alt="Անիմա ռոբոտը">
+        <span class="scan"></span>
+        <span class="tag">Անիմա Ռոբոտ</span>
+      </div>
+
+      <div class="col r">
+        <div class="rcard" style="--d:.3s"><span class="rn">03</span><div class="ric"><svg viewBox="0 0 24 24"><path d="M21 12a8 8 0 0 1-11.800 7L4 20l1.200-4.400A8 8 0 1 1 21 12z"/><path d="M9.500 9.500a2.500 2.500 0 1 1 3.500 2.300c-.7.400-1 .9-1 1.700M12 16.500h.01"/></svg></div><p>Պատասխանելու է մարդկանց հարցերին</p></div>
+        <div class="rcard" style="--d:.5s"><span class="rn">04</span><div class="ric"><svg viewBox="0 0 24 24"><path d="M3 9l1.500-5h15L21 9M3 9h18M3 9v11h18V9M9 20v-6h6v6"/></svg></div><p>Ներկայանալու է հովանավորի տաղավարում</p></div>
+      </div>
+    </div>
+  </div>
+</section>
+<!-- GROWTH -->
+<section class="growth" id="growth">
+  <div class="wrap">
+    <span class="eyebrow rv">Փառատոնի դինամիկա</span>
+    <h2 class="rv">Չորս տարի՝ կայուն աճ</h2>
+    <p class="lead rv">2023-ից 2026 թվականներին փառատոնի լսարանը և վաճառված գրքերի քանակը շարունակաբար ավելացել են։</p>
+    <div class="cols">
+      <div class="card rv">
+        <div class="tabs" role="group" aria-label="Ցուցանիշ">
+          <button aria-pressed="true" data-m="visitors">Այցելուներ</button>
+          <button aria-pressed="false" data-m="participants">Մասնակիցներ</button>
+          <button aria-pressed="false" data-m="events">Միջոցառումներ</button>
+          <button aria-pressed="false" data-m="books">Վաճառված գրքեր</button>
+        </div>
+        <h3 id="chTitle">Այցելուներ</h3>
+        <div class="cap">2023–2026 թթ.</div>
+        <div class="chart" id="chart"></div>
+        <div class="tip" id="tip" aria-live="polite">Սավառնեք սյունակի վրա՝ արժեքը տեսնելու համար</div>
+      </div>
+      <div class="card rv" style="--d:.15s" id="pbCard">
+        <h3>Աճը 2023-ից 2026-ը</h3>
+        <div class="cap">Հաշվարկված ըստ ներկայացման տվյալների</div>
+        <div class="pb"><div class="row"><span>Վաճառված գրքեր</span><em>+67%</em></div><div class="track"><div class="fill s" data-w="67"></div></div></div>
+        <div class="pb"><div class="row"><span>Այցելուներ</span><em>+33%</em></div><div class="track"><div class="fill" data-w="33"></div></div></div>
+        <div class="pb"><div class="row"><span>Մասնակիցներ</span><em>+25%</em></div><div class="track"><div class="fill" data-w="25"></div></div></div>
+        <div class="pb"><div class="row"><span>Միջոցառումներ</span><em>+12%</em></div><div class="track"><div class="fill" data-w="12"></div></div></div>
+        <div class="pb"><div class="row"><span>Թիրախ 2027՝ այցելուներ</span><em>15,000+</em></div><div class="track"><div class="fill s" data-w="100"></div></div></div>
+        <div class="pb"><div class="row"><span>Թիրախ 2027՝ այցելուների և ներգրավվածության աճ</span><em>×2</em></div><div class="track"><div class="fill s" data-w="100"></div></div></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- WHY -->
+<section class="why dark" id="why">
+  <div class="wrap">
+    <div class="whead"><div><span class="eyebrow rv">Ռազմավարական համընկնում</span>
+    <h2 class="rv">Ինչու՞ հենց Կոկա Կոլան</h2><p class="lead rv" style="margin-top:6px">ԿարդաLove-ի 2027-ի ուղղությունը բնականորեն համընկնում է Կոկա-Կոլա ընկերության կրթական, մշակութային, սոցիալական և թվային ներկայության հետ։</p></div><img class="scene rv" style="--d:.15s" src="img/booth.webp" alt="Կոկա-Կոլայի ընթերցանության լաունջ"></div>
+    <div class="grid4">
+      <div class="tile rv"><div class="ic"><svg viewBox="0 0 24 24"><path d="M4 5a2 2 0 0 1 2-2h13v16H6a2 2 0 0 0-2 2z"/><path d="M8 7h7M8 11h5"/></svg></div><h3>Կրթություն և գրագիտություն</h3><p>Ինքնակրթության, ինքնազարգացման և ընթերցանության համատեղ օրակարգ։</p></div>
+      <div class="tile rv" style="--d:.1s"><div class="ic"><svg viewBox="0 0 24 24"><path d="M12 3l2.6 5.6 6 .7-4.5 4.1 1.3 6L12 16.400 6.600 19.400l1.300-6L3.400 9.300l6-.7z"/></svg></div><h3>Մշակութային ազդեցություն</h3><p>Ընկերության ներկայությունը կապվում է սիրելի, վստահելի և հանրային արժեք ստեղծող իրադարձության հետ։</p></div>
+      <div class="tile rv" style="--d:.2s"><div class="ic"><svg viewBox="0 0 24 24"><rect x="3" y="3" width="7" height="7" rx="1"/><rect x="14" y="3" width="7" height="7" rx="1"/><rect x="3" y="14" width="7" height="7" rx="1"/><path d="M14 14h3v3M21 14v7h-4M14 21h.01"/></svg></div><h3>Ժամանակակից ընկերության կերպար</h3><p>ԱԲ/AI, QR և ինտերակտիվ լուծումները ստեղծում են ժամանակակից բրենդային touchpoint-ներ։</p></div>
+      <div class="tile rv" style="--d:.3s"><div class="ic"><svg viewBox="0 0 24 24"><path d="M12 21s-8-5.2-8-11a4.500 4.500 0 0 1 8-2.800A4.500 4.500 0 0 1 20 10c0 5.800-8 11-8 11z"/></svg></div><h3>Սոցիալական պատասխանատվություն</h3><p>Կոկա-Կոլայի աջակցությամբ ԿարդաLove գրքի փառատոնը դառնում է կրթական մեծ հարթակ տարբեր տարիքային խմբերի համար։</p></div>
+    </div>
+  </div>
+</section>
+
+<!-- TECH -->
+<section class="tech dark" id="tech">
+  <div class="wrap split">
+    <div>
+      <span class="eyebrow rv">Թվային նորարարություն</span>
+      <h2 class="rv">Տեխնոլոգիաները՝ որպես գրքային մոգություն</h2>
+      <p class="lead rv" style="margin-bottom:34px">2027-ին փառատոնը ինտեգրելու է թվային, տեխնիկական և ԱԲ/AI գործիքներ՝ դասական գրականությունը դարձնելով կենդանի ու խաղային։</p>
+      <div class="phone rv"><div class="scr">
+        <div class="call">ՀԵՌԱԽՈՍԱՅԻՆ ԶՐՈՒՅՑ</div>
+        <div class="bub l">Բարև, ես Դիքենսն եմ…</div>
+        <div class="bub r">Ի՞նչ կխորհրդեք կարդալ այս ձմռանը։</div>
+        <div class="bub l">Սկսեք ձեր սիրելի պատմությունից։</div>
+        <div class="bub r">Շնորհակալություն։ ✦</div>
+      </div></div>
+    </div>
+    <div class="tgrid">
+      <div class="tc rv"><small>ՀԵՌԱԽՈՍԱՅԻՆ ԶՐՈՒՅՑ</small><h3>«Բարև, ես Դիքենսն եմ…»</h3><p>Այցելուները կարող են զրուցել Մաթևոսյանի, Դոստոևսկու, Դիքենսի հետ։</p></div>
+      <div class="tc rv" style="--d:.08s"><small>ՀԵՔԻԱԹԻ ԶՈՆԱ</small><h3>Թումանյանը հեքիաթ է կարդում</h3><p>Երեխաների և ընտանիքների համար նախատեսված առանձին զոնա։</p></div>
+      <div class="tc rv" style="--d:.16s"><small>ՁԱՅՆԱՅԻՆ ԺԱՄԵՐ</small><h3>Բանաստեղծական ձայնային ժամեր</h3><p>Օրվա տարբեր պահերին հնչում են հայ բանաստեղծների ընթերցումներ։</p></div>
+      <div class="tc rv" style="--d:.24s"><small>QR ՈՒՂԻՆԵՐ</small><h3>Թվային նավիգացիա և խաղեր</h3><p>Ներքին ուղիներ, խաղային առաջադրանքներ, բրենդային touchpoint-ներ։</p></div>
+    </div>
+  </div>
+</section>
+
+<!-- GAME -->
+<section class="game" id="game">
+  <div class="wrap">
+    <span class="eyebrow rv">Ծրագրային նոր ձևաչափ</span>
+    <h2 class="rv">Դասական հարցուպատասխանից դեպի ինտելեկտուալ մրցակցություն</h2>
+    <div class="gg">
+      <div class="g rv"><div class="q">?</div><h3>Ի՞նչ, Որտե՞ղ, Ե՞րբ</h3><p>Թիմային ինտելեկտուալ խաղ՝ գրական հարցերով։</p></div>
+      <div class="g rv" style="--d:.08s"><div class="q">⚡</div><h3>Թույլ օղակ</h3><p>Արագ մտածողություն և գրքային գիտելիք։</p></div>
+      <div class="g rv" style="--d:.16s"><div class="q">1M</div><h3>Ով է ուզում դառնալ միլիոն գրքատեր</h3><p>Գրքասերների մեծ խաղ՝ հատուկ մրցանակներով։</p></div>
+      <div class="g rv"><div class="q">Aa</div><h3>Այլ կերպի առաջնություն</h3><p>Բառերի, կերպարների և գրքերի ստեղծարար բացատրություն։</p></div>
+      <div class="g rv" style="--d:.08s"><div class="q">✱</div><h3>Հանելուկների մրցաշար</h3><p>Ընտանեկան և մանկական ներգրավվածություն։</p></div>
+      <div class="g hl rv" style="--d:.16s"><div class="q">★</div><h3>Գլխավոր հովանավոր</h3><p>Գլխավոր հովանավորը կարող է դառնալ խաղային ծրագրի հիմնական բրենդային ներկայությունը՝ անվանակարգեր, մրցանակներ, բրենդավորված հարցեր և հատուկ ֆինալ։</p></div>
+    </div>
+  </div>
+</section>
+
+<!-- CONTENT NUMBERS -->
+<section class="dark" id="content" style="padding:90px 0">
+  <div class="wrap">
+    <span class="eyebrow rv">Բովանդակային հենասյուներ</span>
+    <h2 class="rv">Շնորհանդեսներ, ժամանակակից գրողներ և միջազգային հյուրի ներգրավում</h2>
+    <div class="nums">
+      <div class="nm rv"><b><span data-n="3">0</span></b><h3>Մասշտաբային գրքի շնորհանդես</h3><p>Նոր գրքերի մեծ ներկայացումներ՝ մեդիա-արժեքով և մեծ լսարանով։</p></div>
+      <div class="nm rv" style="--d:.08s"><b><span data-n="8">0</span>+</b><h3>Հայ ժամանակակից գրողներ</h3><p>Պանելային քննարկումներ և գրողի անմիջական ներկայությամբ ձևաչափ։</p></div>
+      <div class="nm rv" style="--d:.16s"><b><span data-n="1">0</span></b><h3>Միջազգային հյուր</h3><p>Միջազգային գրողի ներգրավում միջոցառումներում և նեթվորքինգում։</p></div>
+      <div class="nm rv" style="--d:.24s"><b>∞</b><h3>Ընթերցանության նոր սերունդ</h3><p>Երեխաներ, երիտասարդներ, ընտանիքներ և մասնագիտական համայնքներ՝ մեկ տարածքում։</p></div>
+    </div>
+  </div>
+</section>
+
+<!-- MARKETING -->
+<section class="mkt" id="marketing">
+  <img class="wm" src="img/logo.webp" alt="" aria-hidden="true">
+  <div class="wrap">
+    <span class="eyebrow rv">Մարքեթինգային մասշտաբայնացում</span>
+    <h2 class="rv">Բյուջե, թիրախային ալիքներ, չափելի արդյունք</h2>
+    <p class="lead rv">2027-ին շեշտակիորեն աճելու է մարքեթինգային բյուջեն՝ ներգրավելով ավելի թիրախային լսարաններ և ստեղծելով ավելի մեծ մասնակցային հոսք դեպի փառատոնը։</p>
+    <div class="mk">
+      <div class="m rv"><div class="ic"><svg viewBox="0 0 24 24"><circle cx="12" cy="8" r="4"/><path d="M4 21c0-4.400 3.600-7 8-7s8 2.600 8 7"/></svg></div><h3>Influencer strategy</h3><p>Թիրախային ինֆլուենսերներ՝ գրքային, կրթական, lifestyle և ընտանեկան լսարաններում։</p></div>
+      <div class="m rv" style="--d:.06s"><div class="ic"><svg viewBox="0 0 24 24"><rect x="7" y="2" width="10" height="20" rx="2"/><path d="M11 18h2"/></svg></div><h3>UGC creators</h3><p>Այցելուների փորձառության վրա հիմնված reels, stories և TikTok ձևաչափեր։</p></div>
+      <div class="m rv" style="--d:.12s"><div class="ic"><svg viewBox="0 0 24 24"><path d="M4 5h13v14H6a2 2 0 0 1-2-2z"/><path d="M17 9h3v8a2 2 0 0 1-2 2M8 9h5M8 13h5"/></svg></div><h3>ԶԼՄ և PR</h3><p>Նախափառատոնային հրապարակումներ, հարցազրույցներ, onsite լուսաբանում։</p></div>
+      <div class="m rv" style="--d:.18s"><div class="ic"><svg viewBox="0 0 24 24"><path d="M3 4h18l-7 8v6l-4 2v-8z"/></svg></div><h3>Digital funnel</h3><p>Գրանցում, հիշեցումներ, QR-ուղիներ, կոնտենտի շարունակական տարածում։</p></div>
+      <div class="m rv" style="--d:.24s"><div class="ic"><svg viewBox="0 0 24 24"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="M10 9l5 3-5 3z"/></svg></div><h3>Brand content</h3><p>Ընկերության հետ համատեղ տեսանյութեր՝ կրթություն, գիրք, ֆինանսական գրագիտություն։</p></div>
+    </div>
+    <div class="quote rv">Հովանավորի տեսանելիությունը ոչ թե միայն լոգո է, այլ պատմություն, կոնտենտ և մասնակցային փորձառություն։</div>
+      <div class="shelfrow rv" style="margin-top:40px"><img class="shelf2" src="img/shelves.webp" alt="Գրադարակներ՝ գրքերով և Կոկա-Կոլայի շշերով" loading="lazy"></div>
+  </div>
+</section>
+
+<!-- BUDGET -->
+<section class="budget dark" id="budget">
+  <div class="wrap">
+    <span class="eyebrow rv">Հովանավորչական բյուջեի բաշխում</span>
+    <h2 class="rv">Փառատոնի հովանավորչական բյուջեն</h2>
+    <div class="split">
+      <div class="donut rv" id="donut">
+        <svg viewBox="0 0 200 200" role="img" aria-label="Բյուջեի բաշխում՝ 4, 2 և 1 մլն">
+          <circle cx="100" cy="100" r="76" stroke="rgba(255,255,255,.08)"/>
+          <circle class="seg" data-i="0" cx="100" cy="100" r="76" stroke="#ffd23f"/>
+          <circle class="seg" data-i="1" cx="100" cy="100" r="76" stroke="#3fc1d9"/>
+          <circle class="seg" data-i="2" cx="100" cy="100" r="76" stroke="#ff8c5a"/>
+        </svg>
+        <div class="ctr"><b id="dv">4 մլն</b><small id="dl">Գլխավոր հովանավոր</small></div>
+      </div>
+      <div>
+        <button class="tier rv" data-i="0" aria-pressed="true"><div class="top"><span><i class="sw" style="background:#ffd23f"></i>ԳԼԽԱՎՈՐ ՀՈՎԱՆԱՎՈՐ</span><b>4 մլն</b></div><p>Ամենաբարձր տեսանելիություն, ամենագլխավոր դիրքավորում, activation zone, խաղային ծրագրի բրենդավորում։</p><div class="track"><div class="fill" data-w="100"></div></div></button>
+        <button class="tier rv" data-i="1" aria-pressed="false" style="--d:.1s"><div class="top"><span><i class="sw" style="background:#3fc1d9"></i>ՀՈՎԱՆԱՎՈՐ</span><b>2 մլն</b></div><p>Onsite և digital ներկայություն։</p><div class="track"><div class="fill" data-w="50"></div></div></button>
+        <button class="tier rv" data-i="2" aria-pressed="false" style="--d:.2s"><div class="top"><span><i class="sw" style="background:#ff8c5a"></i>ԳՈՐԾԸՆԿԵՐ</span><b>1 մլն</b></div><p>Թեմատիկ activation-ի աջակցություն։</p><div class="track"><div class="fill" data-w="25"></div></div></button>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- PACKAGE -->
+<section class="pkg" id="package">
+  <div class="wrap">
+    <span class="eyebrow rv">Գլխավոր հովանավորի փաթեթ</span>
+    <h2 class="rv">Ինչ է տրամադրվում գլխավոր հովանավորին</h2>
+    <div class="pk">
+      <div class="p rv"><span class="n">01</span><h3>Անվանական տեսանելիություն</h3><p>Գլխավոր հովանավորի կարգավիճակ բոլոր հիմնական հաղորդակցություններում։</p></div>
+      <div class="p rv" style="--d:.08s"><span class="n">02</span><h3>Onsite բրենդավորում</h3><p>Մուտքի գոտի, քարտեզ, գլխավոր բեմ, ցուցանակներ և ֆոտո գոտիներ։</p></div>
+      <div class="p rv" style="--d:.16s"><span class="n">03</span><h3>Հատուկ activation zone</h3><p>Կոկա-Կոլայի ընթերցանության և ինքնակրթության լաունջ։</p></div>
+      <div class="p rv"><span class="n">04</span><h3>Digital &amp; PR փաթեթ</h3><p>Սոցցանցային հրապարակումներ, influencer/UGC ինտեգրացիա, մամուլի հիշատակումներ։</p></div>
+      <div class="p rv" style="--d:.08s"><span class="n">05</span><h3>Հյուրասիրություն</h3><p>Թեմատիկ միջոցառումներում և ակտիվության գոտիներում՝ բրենդավորված նվերներ։</p></div>
+      <div class="p rv" style="--d:.16s"><span class="n">06</span><h3>Post-event report</h3><p>Մեդիա ծածկույթ, սոցիալական ցուցանիշներ, onsite ներգրավվածություն և արդյունքներ։</p></div>
+    </div>
+    <p class="note rv">Հնարավոր է նաև համատեղ ենթակարգախոս։</p>
+  </div>
+</section>
+
+<!-- ACTIVATIONS -->
+<section class="act dark" id="activations">
+  <div class="wrap">
+    <div class="whead"><div><span class="eyebrow rv">Հատուկ activation-ներ</span>
+    <h2 class="rv">Գլխավոր հովանավորի ներկայությունը դարձնել օգտակար, հիշվող և կիսվող</h2></div><img class="scene rv" style="--d:.15s" src="img/fridge.webp" alt="Կոկա-Կոլայի սառնարան՝ գրքերով" loading="lazy"></div>
+    <div class="ag">
+      <div class="a rv"><div class="ring"><span>1</span></div><div><h3>Միլիոն գրքատեր՝ հատուկ եզրափակիչ</h3><p>Բրենդավորված խաղային ֆինալ, մրցանակներ և բարձր տարածելիություն։</p></div></div>
+      <div class="a rv" style="--d:.08s"><div class="ring"><span>2</span></div><div><h3>Reader's Club</h3><p>Փառատոնային QR-գրանցում՝ հետագայում ընթերցանության ակումբի ձևավորմամբ։</p></div></div>
+      <div class="a rv"><div class="ring"><span>3</span></div><div><h3>«Իմ Կոկա-Կոլան, իմ գիրքը»</h3><p>Այցելուները կիսվում են իրենց նպատակով և սիրելի գրքով՝ UGC ալիքի համար։</p></div></div>
+      <div class="a rv" style="--d:.08s"><div class="ring"><span>4</span></div><div><h3>AI Author Call</h3><p>Հեղինակների հետ հեռախոսային փորձառության համահեղինակված գոտի կամ sponsor tag։</p></div></div>
+    </div>
+  </div>
+</section>
+
+<!-- MATRIX -->
+<section class="matrix" id="matrix">
+  <div class="wrap">
+    <span class="eyebrow rv">Տեսանելիության մատրիցա</span>
+    <h2 class="rv">Ներկայություն փառատոնի ողջ ճանապարհին</h2>
+    <div class="tabs rv" id="phase" role="group" aria-label="Փուլ">
+      <button aria-pressed="false" data-p="1">Մինչև փառատոն</button>
+      <button aria-pressed="false" data-p="2">Փառատոնի օրերին</button>
+      <button aria-pressed="false" data-p="3">Փառատոնից հետո</button>
+      <button aria-pressed="true" data-p="0">Բոլորը</button>
+    </div>
+    <div class="mx mxs rv"><div class="in">
+      <div class="mxh"><div>Ալիք</div><div data-c="1">Մինչև փառատոն</div><div data-c="2">Փառատոնի օրերին</div><div data-c="3">Փառատոնից հետո</div></div>
+      <div class="mxr"><div>Digital</div><div data-c="1">Հայտարարություններ, reels, sponsor tag, registration page</div><div data-c="2">Live stories, UGC, QR mechanics, influencer ներկայություն</div><div data-c="3">Thank-you video, recap reels, ֆոտո-հրապարակումներ</div></div>
+      <div class="mxr"><div>Onsite</div><div data-c="1">Նավիգացիոն pre-visuals, բրենդավորված քարտեզ</div><div data-c="2">Մուտք, բեմ, ֆոտո գոտի, lounge, խաղեր, ցուցանակներ</div><div data-c="3">Հետադարձ կապի QR և հաղորդակցման շարունակականություն</div></div>
+      <div class="mxr"><div>PR / Media</div><div data-c="1">Մամուլի հաղորդագրություն, նախնական հարցազրույցներ</div><div data-c="2">Մեդիա լուսաբանում, հյուրերի մեկնաբանություններ</div><div data-c="3">Արդյունքների հոդված և հաշվետվություն</div></div>
+      <div class="mxr"><div>Experience</div><div data-c="1">Համատեղ activation-ի announcement</div><div data-c="2">Հյուրասիրություն, խաղեր, AI call</div><div data-c="3">Փորձառության արդյունքների չափում</div></div>
+    </div></div>
+    <p class="note rv">Մատրիցան կարող է վերջնականացվել հովանավորի բրենդային պահանջների և հաղորդակցման օրացույցի համաձայն։</p>
+  </div>
+</section>
+
+<!-- RESULTS -->
+<section class="res dark" id="results">
+  <div class="wrap">
+    <span class="eyebrow rv">Չափելի արդյունքներ</span>
+    <h2 class="rv">Հովանավորչությունը ավարտվում է տվյալներով</h2>
+    <p class="lead rv">Փառատոնից հետո գլխավոր հովանավորը ստանում է հստակ հաշվետվություն, կոնտենտային փաթեթ և հաջորդ տարվա համագործակցության հիմք։</p>
+    <div class="rg">
+      <div class="r rv" style="--o:0"><svg class="meter" viewBox="0 0 64 64"><circle class="bg" cx="32" cy="32" r="28"/><circle class="fg" cx="32" cy="32" r="28"/></svg><h3>Այցելություն</h3><p>Ընդհանուր footfall, օրերի բաշխում, peak hours։</p></div>
+      <div class="r rv" style="--o:0;--d:.08s"><svg class="meter" viewBox="0 0 64 64"><circle class="bg" cx="32" cy="32" r="28"/><circle class="fg" cx="32" cy="32" r="28"/></svg><h3>Ներգրավվածություն</h3><p>Activation zone այցելություններ, խաղերի մասնակիցներ։</p></div>
+      <div class="r rv" style="--o:0;--d:.16s"><svg class="meter" viewBox="0 0 64 64"><circle class="bg" cx="32" cy="32" r="28"/><circle class="fg" cx="32" cy="32" r="28"/></svg><h3>Digital reach</h3><p>Տեսանյութերի դիտումներ, UGC քանակ, influencer performance։</p></div>
+      <div class="r rv" style="--o:0"><svg class="meter" viewBox="0 0 64 64"><circle class="bg" cx="32" cy="32" r="28"/><circle class="fg" cx="32" cy="32" r="28"/></svg><h3>Media value</h3><p>ԶԼՄ հրապարակումներ, mention-ներ, հարցազրույցներ։</p></div>
+      <div class="r rv" style="--o:0;--d:.08s"><svg class="meter" viewBox="0 0 64 64"><circle class="bg" cx="32" cy="32" r="28"/><circle class="fg" cx="32" cy="32" r="28"/></svg><h3>Վաճառք գրքային տաղավարներում</h3><p>Benefit-ների օգտագործում, գործընկերային վաճառքներ։</p></div>
+      <div class="r rv" style="--o:0;--d:.16s"><svg class="meter" viewBox="0 0 64 64"><circle class="bg" cx="32" cy="32" r="28"/><circle class="fg" cx="32" cy="32" r="28"/></svg><h3>Brand sentiment</h3><p>Այցելուների հետադարձ կապ և post-event survey։</p></div>
+    </div>
+  </div>
+</section>
+
+<!-- CTA -->
+<section class="final" id="contact">
+  <span class="blob" style="width:300px;height:300px;left:-80px;top:-60px"></span>
+  <span class="blob" style="width:200px;height:200px;right:6%;bottom:-50px;animation-delay:-4s"></span>
+  <div class="wrap" style="position:relative">
+    <div class="lock rv"><span>Կարդա<b>Love</b></span><i></i><span class="ccname big"><img src="img/logo.webp" alt="Coca-Cola"></span></div>
+    <span class="eyebrow" style="color:var(--deep)">Շնորհակալություն</span>
+    <h2 class="rv">Եկեք 2027-ին միասին ստեղծենք ԿարդաLove-ի նոր նշաձողը</h2>
+    <p class="rv">Գլխավոր հովանավորությունը ընկերությունը տալիս է հնարավորություն դառնալու ոչ միայն փառատոնի աջակից, այլ ընթերցանության, կրթության և մշակութային նոր փորձառության ամենաազդեցիկ ներկայացուցիչ։</p>
+    <div style="display:flex;gap:14px;justify-content:center;flex-wrap:wrap" class="rv">
+      <a class="btn dk" href="tel:+37477250505">+374 77 250505</a>
+      <a class="btn out" href="mailto:info@kardalove.am">info@kardalove.am</a>
+    </div>
+  </div>
+</section>
+<footer><div class="wrap"><span style="display:flex;align-items:center;gap:10px"><span class="ccname"><img src="img/logo.webp" alt="Coca-Cola"></span>ԿարդաLove 2027 × Կոկա-Կոլա</span><span>Փետրվարի 19–21 · Խորենացի 15, Էլիտ Պլազա</span></div></footer>
+
+<script>
+document.body.classList.remove('no-js');
+const RM=matchMedia('(prefers-reduced-motion: reduce)').matches;
+const $=(s,r=document)=>r.querySelector(s),$$=(s,r=document)=>[...r.querySelectorAll(s)];
+
+// scroll progress + nav
+const nav=$('#nav'),bar=$('#scroll');
+addEventListener('scroll',()=>{
+  nav.classList.toggle('stuck',scrollY>40);
+  bar.style.width=(scrollY/(document.documentElement.scrollHeight-innerHeight)*100)+'%';
+},{passive:true});
+
+// countdown
+const target=new Date('2027-02-19T10:00:00+04:00');
+function tick(){let d=Math.max(0,target-Date.now());const s=Math.floor(d/1000);
+  $('#cd').textContent=Math.floor(s/86400);$('#ch').textContent=String(Math.floor(s%86400/3600)).padStart(2,'0');
+  $('#cm').textContent=String(Math.floor(s%3600/60)).padStart(2,'0');$('#cs').textContent=String(s%60).padStart(2,'0');}
+tick();if(!RM)setInterval(tick,1000);
+
+// counters
+function countUp(el){const n=+el.dataset.n,f=el.dataset.f;if(RM){el.textContent=f?n.toLocaleString('en-US'):n;return}
+  const t0=performance.now(),D=1800;(function step(t){const p=Math.min(1,(t-t0)/D),e=1-Math.pow(1-p,3),v=Math.round(n*e);
+  el.textContent=f?v.toLocaleString('en-US'):v;if(p<1)requestAnimationFrame(step)})(t0)}
+
+// charts
+const DATA={
+  visitors:{t:'Այցելուներ',v:[9000,8000,10000,12000],u:'այցելու',c:'#0a4a5a'},
+  participants:{t:'Մասնակիցներ',v:[2000,1800,2400,2500],u:'մասնակից',c:'#0d6176'},
+  events:{t:'Միջոցառումներ',v:[17,19,15,19],u:'միջոցառում',c:'#0a4a5a'},
+  books:{t:'Վաճառված գրքեր',v:[1200,1300,1500,2000],u:'վաճառված գիրք',c:'#e9a400'}
+};
+const YEARS=[2023,2024,2025,2026];
+let cur='visitors';
+function drawChart(){
+  const d=DATA[cur],W=560,H=300,pl=44,pb=34,pt=24,max=Math.max(...d.v)*1.18,bw=64,gap=(W-pl-4*bw)/4;
+  const y=v=>H-pb-(v/max)*(H-pb-pt);
+  let s=`<svg viewBox="0 0 ${W} ${H}" width="100%" role="img" aria-label="${d.t} 2023–2026">`;
+  for(let i=0;i<=4;i++){const gv=max/1.18*i/4,gy=y(gv);s+=`<line x1="${pl}" x2="${W}" y1="${gy}" y2="${gy}" stroke="#0a4a5a" stroke-opacity=".1"/><text x="${pl-8}" y="${gy+4}" text-anchor="end" font-size="11" fill="#4b6a73">${Math.round(gv).toLocaleString('en-US')}</text>`}
+  let pts=[];
+  d.v.forEach((v,i)=>{const x=pl+gap/2+i*(bw+gap),yy=y(v);pts.push([x+bw/2,yy]);
+    s+=`<rect class="bar" tabindex="0" data-i="${i}" x="${x}" y="${yy}" width="${bw}" height="${H-pb-yy}" rx="10" fill="${d.c}" style="transition-delay:${i*.12}s"/>`;
+    s+=`<text x="${x+bw/2}" y="${H-12}" text-anchor="middle" font-size="13" font-weight="700" fill="#04252e">${YEARS[i]}</text>`;
+    s+=`<text x="${x+bw/2}" y="${yy-8}" text-anchor="middle" font-size="12" font-weight="800" fill="${d.c}">${v.toLocaleString('en-US')}</text>`});
+  s+=`<polyline class="lineP" fill="none" stroke="#ffb703" stroke-width="3.500" stroke-linecap="round" stroke-linejoin="round" points="${pts.map(p=>p.join(',')).join(' ')}"/>`;
+  pts.forEach(p=>s+=`<circle class="dot" cx="${p[0]}" cy="${p[1]}" r="5.500" fill="#fff" stroke="#ffb703" stroke-width="3"/>`);
+  s+='</svg>';
+  const c=$('#chart');c.classList.remove('in');c.innerHTML=s;$('#chTitle').textContent=d.t;
+  $$('.bar',c).forEach(b=>{const show=()=>{const i=+b.dataset.i;$('#tip').textContent=`${YEARS[i]} · ${d.v[i].toLocaleString('en-US')} ${d.u}`};b.addEventListener('mouseenter',show);b.addEventListener('focus',show)});
+  requestAnimationFrame(()=>requestAnimationFrame(()=>c.classList.add('in')));
+}
+$$('[data-m]').forEach(b=>b.addEventListener('click',()=>{cur=b.dataset.m;$$('[data-m]').forEach(x=>x.setAttribute('aria-pressed',x===b));drawChart()}));
+drawChart();
+
+// donut
+const VAL=[4,2,1],LBL=['Գլխավոր հովանավոր','Հովանավոր','Գործընկեր'],R=76,C=2*Math.PI*R;
+const segs=$$('.seg');let acc=0;
+segs.forEach((c,i)=>{const len=VAL[i]/7*C;c.dataset.len=len;c.dataset.off=acc;
+  c.style.strokeDasharray=`0 ${C}`;c.style.strokeDashoffset=-acc;acc+=len;
+  c.addEventListener('click',()=>pick(i));});
+function pick(i){$$('.tier').forEach((t,j)=>t.setAttribute('aria-pressed',j===i));
+  segs.forEach((c,j)=>{c.style.opacity=j===i?1:.35;c.style.strokeWidth=j===i?40:34});
+  $('#dv').textContent=VAL[i]+' մլն';$('#dl').textContent=LBL[i]}
+$$('.tier').forEach(t=>t.addEventListener('click',()=>pick(+t.dataset.i)));
+function runDonut(){segs.forEach((c,i)=>c.style.strokeDasharray=`${c.dataset.len-3} ${C}`);pick(0)}
+
+// reveal observer
+const io=new IntersectionObserver(es=>es.forEach(e=>{if(!e.isIntersecting)return;const el=e.target;el.classList.add('in');io.unobserve(el);
+  $$('[data-n]',el).forEach(countUp);
+  $$('.fill',el).forEach(f=>f.style.width=f.dataset.w+'%');
+  if(el.id==='donut')runDonut();
+  if(el.classList.contains('r')){const i=$$('.r').indexOf(el);const pcts=[.82,.7,.76,.6,.55,.68];el.style.setProperty('--o',176*(1-pcts[i]));}
+}),{threshold:.18});
+$$('.rv').forEach(el=>io.observe(el));
+$$('[data-n]').forEach(el=>{if(!el.closest('.rv'))io.observe(el)});
+$$('.pb,#pbCard,.tier').forEach(el=>io.observe(el));
+// progress fills inside cards that are not .rv wrappers
+const fio=new IntersectionObserver(es=>es.forEach(e=>{if(e.isIntersecting){e.target.style.width=e.target.dataset.w+'%';fio.unobserve(e.target)}}),{threshold:.3});
+$$('.fill').forEach(f=>fio.observe(f));
+
+
+// robot section
+(function(){const rm=matchMedia('(prefers-reduced-motion: reduce)').matches;
+const rio=new IntersectionObserver(es=>es.forEach(e=>{if(e.isIntersecting){e.target.classList.add('in');rio.unobserve(e.target)}}),{threshold:.2});
+document.querySelectorAll('#rbHead,#rbStage').forEach(el=>rio.observe(el));
+const cs=[...document.querySelectorAll('#robot .rcard')],ord=[0,2,1,3].map(i=>cs[i]);let k=0,hv=false;
+cs.forEach(c=>{c.addEventListener('mouseenter',()=>{hv=true;cs.forEach(x=>x.classList.remove('on'))});c.addEventListener('mouseleave',()=>hv=false)});
+if(!rm)setInterval(()=>{if(hv)return;ord.forEach(c=>c.classList.remove('on'));ord[k++%4].classList.add('on')},2600)})();
+
+
+// fizz bubbles
+(function(){const f=document.getElementById('fizz');if(!f||matchMedia('(prefers-reduced-motion: reduce)').matches)return;
+for(let i=0;i<26;i++){const b=document.createElement('span'),z=6+Math.random()*16;b.style.cssText=`left:${Math.random()*100}%;width:${z}px;height:${z}px;animation-duration:${9+Math.random()*10}s;animation-delay:${-Math.random()*14}s;--dx:${(Math.random()-.5)*80}px`;f.appendChild(b)}})();
+
+// matrix phases
+$$('[data-p]').forEach(b=>b.addEventListener('click',()=>{const p=b.dataset.p;$$('[data-p]').forEach(x=>x.setAttribute('aria-pressed',x===b));
+  $$('[data-c]').forEach(c=>c.classList.toggle('hot',p!=='0'&&c.dataset.c===p))}));
+</script>
+</body>
+</html>
